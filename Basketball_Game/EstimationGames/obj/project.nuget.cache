@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nV9IZllmlv0=",
+  "success": true,
+  "projectFilePath": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\EstimationGames.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lukaj\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\lukaj\\.nuget\\packages\\system.text.json\\8.0.4\\system.text.json.8.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

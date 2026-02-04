@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05D36710-BF4D-4BFB-BD0C-E07E9FEB3DD3}|EstimationGames\\EstimationGames.csproj|d:\\projekatgitlab\\olympic games\\basketball-tournament-task\\basketball_game\\estimationgames\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D36710-BF4D-4BFB-BD0C-E07E9FEB3DD3}|EstimationGames\\EstimationGames.csproj|solutionrelative:estimationgames\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D36710-BF4D-4BFB-BD0C-E07E9FEB3DD3}|EstimationGames\\EstimationGames.csproj|d:\\projekatgitlab\\olympic games\\basketball-tournament-task\\basketball_game\\estimationgames\\gameshistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D36710-BF4D-4BFB-BD0C-E07E9FEB3DD3}|EstimationGames\\EstimationGames.csproj|solutionrelative:estimationgames\\gameshistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D36710-BF4D-4BFB-BD0C-E07E9FEB3DD3}|EstimationGames\\EstimationGames.csproj|d:\\projekatgitlab\\olympic games\\basketball-tournament-task\\basketball_game\\estimationgames\\gamepredictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D36710-BF4D-4BFB-BD0C-E07E9FEB3DD3}|EstimationGames\\EstimationGames.csproj|solutionrelative:estimationgames\\gamepredictor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GamesHistory.cs",
+              "DocumentMoniker": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\GamesHistory.cs",
+              "RelativeDocumentMoniker": "EstimationGames\\GamesHistory.cs",
+              "ToolTip": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\GamesHistory.cs",
+              "RelativeToolTip": "EstimationGames\\GamesHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T21:59:26.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GamePredictor.cs",
+              "DocumentMoniker": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\GamePredictor.cs",
+              "RelativeDocumentMoniker": "EstimationGames\\GamePredictor.cs",
+              "ToolTip": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\GamePredictor.cs",
+              "RelativeToolTip": "EstimationGames\\GamePredictor.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T21:38:15.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\Program.cs",
+              "RelativeDocumentMoniker": "EstimationGames\\Program.cs",
+              "ToolTip": "D:\\projekatGitlab\\Olympic Games\\basketball-tournament-task\\Basketball_Game\\EstimationGames\\Program.cs",
+              "RelativeToolTip": "EstimationGames\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-03T17:21:34.013Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
